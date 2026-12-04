@@ -1,14 +1,14 @@
-geoip-lite:direct	25449	(для клиентов)
-geoip:direct	25449	(сводная: private, ru)
-geoip:facebook	122
-geoip:google	6915
+geoip-lite:direct	25479	(для клиентов)
+geoip:direct	25479	(сводная: private, ru)
+geoip:facebook	124
+geoip:google	6788
 geoip:netflix	122
 geoip:private	28
-geoip:proxy	7191	(сводная: facebook, google, netflix, telegram, twitter)
-geoip:ru	25421
+geoip:proxy	7066	(сводная: facebook, google, netflix, telegram, twitter)
+geoip:ru	25451
 geoip:telegram	12
 geoip:twitter	20
-geosite-lite:ru	2439	(для клиентов)
+geosite-lite:ru	2440	(для клиентов)
 geosite:2ch	4
 geosite:2gis	14
 geosite:anthropic	21	(перенос из апстрима)
@@ -23,7 +23,7 @@ geosite:bitrix	11
 geosite:category-ads	850	(перенос из апстрима)
 geosite:category-ai-!cn	224	(перенос из апстрима)
 geosite:category-ai-ru	13
-geosite:category-bank-ru	358
+geosite:category-bank-ru	359
 geosite:category-betting-ru	13
 geosite:category-ecommerce-ru	201
 geosite:category-education-ru	20
@@ -34,7 +34,7 @@ geosite:category-media-ru	148
 geosite:category-media-ru-blocked	132
 geosite:category-medicine-ru	45
 geosite:category-retail-ru	82
-geosite:category-ru	1184
+geosite:category-ru	1185
 geosite:category-tech-media-ru	34
 geosite:category-travel-ru	25
 geosite:category-vpnservices	69	(перенос из апстрима)
@@ -42,7 +42,7 @@ geosite:cdek	3
 geosite:cian	7
 geosite:com	1	(синтетическая: весь .com)
 geosite:comssone	9
-geosite:direct	2439	(сводная: все русские минус proxy)
+geosite:direct	2440	(сводная: все русские минус proxy)
 geosite:discord	28	(перенос из апстрима)
 geosite:drweb	12
 geosite:dzen	4
@@ -51,7 +51,7 @@ geosite:facebook	397	(перенос из апстрима)
 geosite:fonbet	4
 geosite:funpay	3
 geosite:genotek-ru	9
-geosite:geolocation-ru	2439	(алиас direct)
+geosite:geolocation-ru	2440	(алиас direct)
 geosite:gismeteo	7
 geosite:github	66	(перенос из апстрима)
 geosite:google	1081	(перенос из апстрима)
@@ -96,7 +96,7 @@ geosite:reddit	12	(перенос из апстрима)
 geosite:regru	3
 geosite:rossiyasegodnya	17
 geosite:rostelecom	13
-geosite:ru	2439	(алиас direct)
+geosite:ru	2440	(алиас direct)
 geosite:rutracker	9
 geosite:rutube	4
 geosite:sber	100
