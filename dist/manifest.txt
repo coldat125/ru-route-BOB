@@ -20,8 +20,8 @@ geosite:beget	14
 geosite:bestchange	3
 geosite:betboom	2
 geosite:bitrix	11
-geosite:category-ads	850	(перенос из апстрима)
-geosite:category-ai-!cn	224	(перенос из апстрима)
+geosite:category-ads	852	(перенос из апстрима)
+geosite:category-ai-!cn	228	(перенос из апстрима)
 geosite:category-ai-ru	13
 geosite:category-bank-ru	359
 geosite:category-betting-ru	13
@@ -83,7 +83,7 @@ geosite:nic-ru	4
 geosite:notion	7	(перенос из апстрима)
 geosite:ok	19
 geosite:okko	4
-geosite:openai	25	(перенос из апстрима)
+geosite:openai	29	(перенос из апстрима)
 geosite:org	1	(синтетическая: весь .org)
 geosite:oskelly	2
 geosite:overclockers-ru	12
@@ -91,7 +91,7 @@ geosite:ozon	63
 geosite:patreon	4	(перенос из апстрима)
 geosite:positive-technologies	3
 geosite:private	133	(перенос из апстрима)
-geosite:proxy	1419	(сводная: из 26 категорий)
+geosite:proxy	1423	(сводная: из 26 категорий)
 geosite:reddit	12	(перенос из апстрима)
 geosite:regru	3
 geosite:rossiyasegodnya	17
