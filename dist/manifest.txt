@@ -1,11 +1,11 @@
-geoip-lite:direct	25479	(для клиентов)
-geoip:direct	25479	(сводная: private, ru)
-geoip:facebook	124
-geoip:google	6788
+geoip-lite:direct	25501	(для клиентов)
+geoip:direct	25501	(сводная: private, ru)
+geoip:facebook	123
+geoip:google	6681
 geoip:netflix	122
 geoip:private	28
-geoip:proxy	7066	(сводная: facebook, google, netflix, telegram, twitter)
-geoip:ru	25451
+geoip:proxy	6958	(сводная: facebook, google, netflix, telegram, twitter)
+geoip:ru	25473
 geoip:telegram	12
 geoip:twitter	20
 geosite-lite:ru	2440	(для клиентов)
@@ -20,7 +20,7 @@ geosite:beget	14
 geosite:bestchange	3
 geosite:betboom	2
 geosite:bitrix	11
-geosite:category-ads	852	(перенос из апстрима)
+geosite:category-ads	858	(перенос из апстрима)
 geosite:category-ai-!cn	230	(перенос из апстрима)
 geosite:category-ai-ru	13
 geosite:category-bank-ru	359
