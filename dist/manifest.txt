@@ -21,7 +21,7 @@ geosite:bestchange	3
 geosite:betboom	2
 geosite:bitrix	11
 geosite:category-ads	857	(перенос из апстрима)
-geosite:category-ai-!cn	250	(перенос из апстрима)
+geosite:category-ai-!cn	251	(перенос из апстрима)
 geosite:category-ai-ru	14
 geosite:category-bank-ru	360
 geosite:category-betting-ru	13
@@ -91,7 +91,7 @@ geosite:ozon	63
 geosite:patreon	4	(перенос из апстрима)
 geosite:positive-technologies	3
 geosite:private	133	(перенос из апстрима)
-geosite:proxy	1445	(сводная: из 26 категорий)
+geosite:proxy	1446	(сводная: из 26 категорий)
 geosite:reddit	12	(перенос из апстрима)
 geosite:regru	3
 geosite:rossiyasegodnya	17
