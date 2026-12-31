@@ -20,8 +20,8 @@ geosite:beget	14
 geosite:bestchange	3
 geosite:betboom	2
 geosite:bitrix	11
-geosite:category-ads	859	(перенос из апстрима)
-geosite:category-ai-!cn	257	(перенос из апстрима)
+geosite:category-ads	860	(перенос из апстрима)
+geosite:category-ai-!cn	258	(перенос из апстрима)
 geosite:category-ai-ru	14
 geosite:category-bank-ru	361
 geosite:category-betting-ru	13
@@ -54,7 +54,7 @@ geosite:genotek-ru	9
 geosite:geolocation-ru	2467	(алиас direct)
 geosite:gismeteo	7
 geosite:github	45	(перенос из апстрима)
-geosite:google	986	(перенос из апстрима)
+geosite:google	988	(перенос из апстрима)
 geosite:google-play	10	(перенос из апстрима)
 geosite:group-ib	30
 geosite:headhunter	8
@@ -92,7 +92,7 @@ geosite:ozon	63
 geosite:patreon	4	(перенос из апстрима)
 geosite:positive-technologies	3
 geosite:private	133	(перенос из апстрима)
-geosite:proxy	1474	(сводная: из 26 категорий)
+geosite:proxy	1475	(сводная: из 26 категорий)
 geosite:reddit	13	(перенос из апстрима)
 geosite:regru	4
 geosite:rossiyasegodnya	17
