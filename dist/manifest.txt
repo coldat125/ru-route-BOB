@@ -1,14 +1,14 @@
-geoip-lite:direct	25565	(для клиентов)
-geoip:direct	25565	(сводная: private, ru)
-geoip:facebook	125
-geoip:google	6698
+geoip-lite:direct	25504	(для клиентов)
+geoip:direct	25504	(сводная: private, ru)
+geoip:facebook	124
+geoip:google	6733
 geoip:netflix	122
 geoip:private	28
-geoip:proxy	6977	(сводная: facebook, google, netflix, telegram, twitter)
-geoip:ru	25537
+geoip:proxy	7011	(сводная: facebook, google, netflix, telegram, twitter)
+geoip:ru	25476
 geoip:telegram	12
 geoip:twitter	20
-geosite-lite:ru	2467	(для клиентов)
+geosite-lite:ru	2468	(для клиентов)
 geosite:2ch	4
 geosite:2gis	14
 geosite:anthropic	21	(перенос из апстрима)
@@ -23,7 +23,7 @@ geosite:bitrix	11
 geosite:category-ads	860	(перенос из апстрима)
 geosite:category-ai-!cn	258	(перенос из апстрима)
 geosite:category-ai-ru	14
-geosite:category-bank-ru	361
+geosite:category-bank-ru	362
 geosite:category-betting-ru	13
 geosite:category-ecommerce-ru	201
 geosite:category-education-ru	22
@@ -42,7 +42,7 @@ geosite:cdek	3
 geosite:cian	7
 geosite:com	1	(синтетическая: весь .com)
 geosite:comssone	9
-geosite:direct	2467	(сводная: все русские минус proxy)
+geosite:direct	2468	(сводная: все русские минус proxy)
 geosite:discord	28	(перенос из апстрима)
 geosite:drweb	12
 geosite:dzen	4
@@ -51,7 +51,7 @@ geosite:facebook	397	(перенос из апстрима)
 geosite:fonbet	4
 geosite:funpay	3
 geosite:genotek-ru	9
-geosite:geolocation-ru	2467	(алиас direct)
+geosite:geolocation-ru	2468	(алиас direct)
 geosite:gismeteo	7
 geosite:github	45	(перенос из апстрима)
 geosite:google	988	(перенос из апстрима)
@@ -97,7 +97,7 @@ geosite:reddit	13	(перенос из апстрима)
 geosite:regru	4
 geosite:rossiyasegodnya	17
 geosite:rostelecom	13
-geosite:ru	2467	(алиас direct)
+geosite:ru	2468	(алиас direct)
 geosite:rutracker	9
 geosite:rutube	4
 geosite:sber	100
@@ -110,7 +110,7 @@ geosite:sokolov	2
 geosite:soundcloud	3	(перенос из апстрима)
 geosite:spotify	28	(перенос из апстрима)
 geosite:t2-ru	3
-geosite:tbank-ru	112
+geosite:tbank-ru	113
 geosite:telegram	22	(перенос из апстрима)
 geosite:tiktok	44	(перенос из апстрима)
 geosite:timeweb	10
