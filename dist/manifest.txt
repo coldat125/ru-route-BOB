@@ -8,7 +8,7 @@ geoip:proxy	7011	(сводная: facebook, google, netflix, telegram, twitter)
 geoip:ru	25476
 geoip:telegram	12
 geoip:twitter	20
-geosite-lite:ru	2468	(для клиентов)
+geosite-lite:ru	2470	(для клиентов)
 geosite:2ch	4
 geosite:2gis	14
 geosite:anthropic	21	(перенос из апстрима)
@@ -23,7 +23,7 @@ geosite:bitrix	11
 geosite:category-ads	860	(перенос из апстрима)
 geosite:category-ai-!cn	258	(перенос из апстрима)
 geosite:category-ai-ru	14
-geosite:category-bank-ru	362
+geosite:category-bank-ru	364
 geosite:category-betting-ru	13
 geosite:category-ecommerce-ru	201
 geosite:category-education-ru	22
@@ -42,7 +42,7 @@ geosite:cdek	3
 geosite:cian	7
 geosite:com	1	(синтетическая: весь .com)
 geosite:comssone	9
-geosite:direct	2468	(сводная: все русские минус proxy)
+geosite:direct	2470	(сводная: все русские минус proxy)
 geosite:discord	28	(перенос из апстрима)
 geosite:drweb	12
 geosite:dzen	4
@@ -51,7 +51,7 @@ geosite:facebook	397	(перенос из апстрима)
 geosite:fonbet	4
 geosite:funpay	3
 geosite:genotek-ru	9
-geosite:geolocation-ru	2468	(алиас direct)
+geosite:geolocation-ru	2470	(алиас direct)
 geosite:gismeteo	7
 geosite:github	45	(перенос из апстрима)
 geosite:google	988	(перенос из апстрима)
@@ -97,7 +97,7 @@ geosite:reddit	13	(перенос из апстрима)
 geosite:regru	4
 geosite:rossiyasegodnya	17
 geosite:rostelecom	13
-geosite:ru	2468	(алиас direct)
+geosite:ru	2470	(алиас direct)
 geosite:rutracker	9
 geosite:rutube	4
 geosite:sber	100
